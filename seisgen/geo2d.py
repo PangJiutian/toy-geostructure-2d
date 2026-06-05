@@ -1,7 +1,10 @@
 """
 Created on Sun Sep 21 2025
 @author: Qi Pang
-Theme: 2d geological modeling (temporary independence and it will be combined with 3d in the next version!)
+Theme: 2d geological modeling
+
+Inspired by the structural modeling workflow proposed in:
+Wu et al., 2020, Building realistic structure models to train convolutional neural networks for seismic structural interpretation, Geophysics.
 """
 import warnings
 import numpy as np
